@@ -4,7 +4,7 @@
 six==1.14.0
 python-dateutil>=2.6.1
 pytz>=2017.2
-tqdm==4.41.1
+tqdm==4.66.3
 numpy==1.22.0
 scipy==1.10.0
 pillow==13.0.0
